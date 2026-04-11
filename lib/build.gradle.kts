@@ -18,23 +18,23 @@ mavenPublishing {
     pom {
         name.set("Template Sample")
         description.set("Description")
-        inceptionYear.set("2026")
-        url.set("https://github.com/delacrixmorgan/xxx")
+        inceptionYear.set("YEAR")
+        url.set("PROJECT_URL")
         licenses {
             license {
                 name.set("GNU General Public License v3.0")
-                url.set("https://github.com/delacrixmorgan/xxx/blob/main/LICENSE.md")
+                url.set("PROJECT_URL/blob/main/LICENSE.md")
             }
         }
         developers {
             developer {
-                id.set("delacrixmorgan")
-                name.set("Morgan Koh")
-                email.set("delacrixmorgan@gmail.com")
+                id.set("USERNAME")
+                name.set("NAME")
+                email.set("EMAIL")
             }
         }
         scm {
-            url.set("https://github.com/delacrixmorgan/xxx")
+            url.set("PROJECT_URL")
         }
     }
     publishToMavenCentral(automaticRelease = true)
